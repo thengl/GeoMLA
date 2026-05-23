@@ -583,7 +583,7 @@ m.s
     ## Variable importance mode:         none 
     ## OOB prediction error:             0.09217582
 
-this shows that the model is succesful with the OOB prediction error of about 0.09. This number is rather abstract so we can also check what is the actual classification accuracy using hard classes:
+this shows that the model is successful with the OOB prediction error of about 0.09. This number is rather abstract so we can also check what is the actual classification accuracy using hard classes:
 
 ``` r
 m.s0 <- ranger(fm.s, rm.s, mtry=22, num.trees=150, seed=1)
